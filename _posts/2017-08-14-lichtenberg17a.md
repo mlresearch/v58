@@ -27,6 +27,7 @@ lastpage: 25
 page: 13-25
 order: 13
 cycles: false
+bibtex_author: Lichtenberg, Jan M. and {\c{S}}im{\c{s}}ek, {\"{O}}zg{\"{u}}r
 author:
 - given: Jan M.
   family: Lichtenberg
